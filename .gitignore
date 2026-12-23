@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+server/.env.*
+
+# Build output
+dist/
+client/dist/
+server/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Local CSS backup - keep locally, don't publish
+client/src/CssAppBackup.txt
+client/src/App_Backup_Before_Code0.jsx
