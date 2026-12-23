@@ -124,7 +124,7 @@ Base URL: `http://localhost:5001/api`
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/nidhikadival/ApplyNest.git
 cd ApplyNest
 ```
 
